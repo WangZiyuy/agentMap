@@ -1,0 +1,34 @@
+# For a new checkout, copy this file to utils/config.yaml before running.
+# Keep any existing local config. Edit only the private copy, which Git ignores.
+# Paths below are examples relative to the repository root. Replace the image
+# bounds and paths together. No input data or functional credentials are included.
+CURRENT_MODE: REACT
+CURRENT_SET: example
+MAP_SHP_PATH: ./data/example/graph.shp
+TRAJ_DATA_DIR: ./data/example/trajectories
+TRAJ_CACHE_DIR: ./topomap_environment/trajectory_cache/example
+use_traj: true
+TRAJ_USAGE_MODE: flow
+ENABLE_FLOW_VIRTUAL_CANDIDATE: true
+USE_CRITIC_STAGE: false
+VISION_DECISION_MODE: isolated_batch
+ENABLE_SURFACE_PRECHECK: true
+RS_IMG:
+  full_img_path: ./data/example/imagery.tif
+  full_traj_img_path: ./data/example/trajectories.png
+  # Comma-separated min_lon, max_lon, min_lat, max_lat (illustrative only).
+  global_bound: "0.00,0.02,0.00,0.02"
+  offset_lon: 0.0
+  offset_lat: 0.0
+CLEAN_THRESH: 25
+CANDIDATE_CORRIDOR_DEDUP_PATH_M: 30.0
+FLOW_CLUSTER_METHOD: peak
+
+# The agent and optional review steps share this Qwen client.
+# Set the OpenAI-compatible API_BASE and API_KEY only in utils/config.yaml.
+# Values are literal. The YAML reader does not expand environment variables.
+Qwen:
+  API_BASE: "https://example.invalid/v1"
+  API_KEY: "REPLACE_ME"
+  MAX_TOKENS: 4096
+  MODEL: qwen3-vl-plus

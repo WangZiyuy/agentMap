@@ -1,0 +1,3 @@
+# Preserve evaluation source bytes and protocol fingerprints across checkouts.
+metrics/**/*.py -text
+metrics/*.py -text

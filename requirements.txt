@@ -1,0 +1,26 @@
+# Direct packages from the Python 3.10 research environment. Match GDAL to the native library.
+affine==2.4.0
+fiona==1.10.1
+GDAL==3.10.1
+geopandas==1.1.1
+langchain==0.3.27
+langchain-core==0.3.74
+langchain-openai==0.3.32
+loguru==0.7.3
+matplotlib==3.10.5
+networkx==3.3
+numpy==2.1.2
+opencv-python==4.12.0.88
+pandas==2.3.1
+Pillow==11.0.0
+pydantic==2.11.7
+pyproj==3.7.1
+PyYAML==6.0.2
+rasterio==1.4.4
+rtree==1.4.1
+scikit-image==0.25.2
+scikit-learn==1.7.2
+scipy==1.15.3
+shapely==2.1.1
+tqdm==4.67.1
+utm==0.8.1
